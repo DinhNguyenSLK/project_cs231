@@ -7,8 +7,8 @@
 
 ## 📽️ Demo
 
-> **[▶ Xem video demo tại đây](YOUR_DEMO_VIDEO_LINK)**  
-> *(thay link video YouTube / Google Drive của bạn vào đây)*
+> **[▶ Xem video demo tại đây](./video_demo)**  
+
 
 ---
 
