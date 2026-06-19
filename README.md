@@ -71,8 +71,6 @@ deepfake-cls/
 ├── app/
 │   ├── app.py                 # Streamlit web app (modular)
 │   └── face_utils.py          # Face detection helpers cho UI
-├── utils/
-│   └── demo.py                # Standalone demo script (all-in-one)
 ├── requirements.txt
 └── README.md
 ```
@@ -127,11 +125,6 @@ streamlit run app/app.py
 
 Mở trình duyệt tại `http://localhost:8501`. Upload ảnh hoặc video, chọn số frame, nhấn **▶ Chạy Predict**.
 
-### Chạy script demo (không cần UI)
-
-```bash
-python utils/demo.py
-```
 
 ### Chuẩn bị dữ liệu từ FaceForensics++
 
