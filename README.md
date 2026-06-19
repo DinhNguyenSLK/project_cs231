@@ -194,7 +194,7 @@ Input (299×299×3)
 DEFAULT_CHECKPOINT = "path/to/your/checkpoint.pth"
 ```
 
-> **[⬇ Download checkpoint (Google Drive)](YOUR_CHECKPOINT_LINK)**
+> **[⬇ Download checkpoint (Google Drive)](https://drive.google.com/file/d/1PWy2CKPbNya7NBc0zOOvU-0Q8Q8id0JK/view?usp=sharing)**
 
 ---
 
